@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background: teal;
+    color: white;
+    padding: 20px;
+}
+
+/* Flex Boxes */
+.flex-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.nav-box {
+    background: white;
+    padding: 30px;
+    width: 150px;
+    box-shadow: 0 0 10px gray;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.nav-box:hover {
+    transform: scale(1.1);
+    background: teal;
+    color: white;
+}
+
+/* Sections */
+.content-section {
+    padding: 30px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Inputs */
+input, textarea {
+    width: 250px;
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    padding: 8px 15px;
+    background: teal;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkcyan;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: white;
+    margin: 5px auto;
+    padding: 8px;
+    width: 200px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+li:hover {
+    background: lightgray;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .flex-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task-2 Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My Task-2 Project</h1>
+</header>
+
+<!-- Flex Navigation Boxes -->
+<section class="flex-container">
+    <div class="nav-box" onclick="showSection('home')">Home</div>
+    <div class="nav-box" onclick="showSection('todo')">To-Do</div>
+    <div class="nav-box" onclick="showSection('contact')">Contact</div>
+</section>
+
+<!-- HOME SECTION -->
+<section id="home" class="content-section">
+    <h2>Welcome</h2>
+    <p>This is my intermediate internship project using HTML, CSS and JavaScript.</p>
+</section>
+
+<!-- TODO SECTION -->
+<section id="todo" class="content-section hidden">
+    <h2>To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button onclick="addTask()">Add Task</button>
+    <ul id="taskList"></ul>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="content-section hidden">
+    <h2>Contact Form</h2>
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Enter your name"><br>
+        <input type="email" id="email" placeholder="Enter your email"><br>
+        <textarea id="message" placeholder="Enter your message"></textarea><br>
+        <button type="submit">Submit</button>
+    </form>
+    <p id="formMessage"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
